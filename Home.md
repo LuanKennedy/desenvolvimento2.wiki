@@ -1,4 +1,3 @@
-Welcome to the desenvolvimento2 wiki!
 Luan Kennedy(20 anos): Estagiário na totvs juritis, com habilidades predominantes no frontend, cursando o 3º semestre do curso de sistemas de informação.
 
 Pedro Cordeiro: Sou Pedro Cordeiro Franco, e atualmente estudos Sistemas de Informação na Universidade Presbiteriana Mackenzie. Estou cursando o terceiro semestre do curso e ainda não estou atuando na área.
