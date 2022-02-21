@@ -1,4 +1,4 @@
-Luan Kennedy(20 anos): dev na totvs juritis, com habilidades predominantes no frontend, cursando o 3º semestre do curso de sistemas de informação.
+Luan Kennedy(20 anos): estagiário na totvs juritis(js e dotnet), com habilidades predominantes no frontend, cursando o 3º semestre do curso de sistemas de informação.
 
 Pedro Cordeiro(19 anos): Sou Pedro Cordeiro Franco, e atualmente estudos Sistemas de Informação na Universidade Presbiteriana Mackenzie. Estou cursando o terceiro semestre do curso e ainda não estou atuando na área.
 
