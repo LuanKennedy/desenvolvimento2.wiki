@@ -1,1 +1,1 @@
-Pedro
+Pedro Cordeiro(19 anos): Sou Pedro Cordeiro Franco, e atualmente estudos Sistemas de Informação na Universidade Presbiteriana Mackenzie. Estou cursando o terceiro semestre do curso e ainda não estou atuando na área.
