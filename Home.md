@@ -1,1 +1,1 @@
-Welcome to the desenvolvimento2 wiki!
+Sejam bem vindos ao projeto de desenvolvimento de sistemas II, ministrado pela Professora Ana Claudia. 
