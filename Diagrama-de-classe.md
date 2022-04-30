@@ -1,3 +1,3 @@
 
-![diagrama de classes-Page-2 drawio (2)](https://user-images.githubusercontent.com/89556525/166089345-701b1877-0bc8-41e1-96d2-131fbe1e1dc2.png)
+![diagrama de classes-Page-2 drawio (3)](https://user-images.githubusercontent.com/89556525/166126368-fbee7b6a-5a65-421b-b8e6-71007331d229.png)
 
