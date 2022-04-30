@@ -7,8 +7,5 @@
 
 
 
-![Diagrama de caso de uso corrigido](https://user-images.githubusercontent.com/89556525/166089494-d483cdb7-4024-4a0d-ae09-44fce237687f.jpg)
-
-
 O prototipo no figma foi feito pelos dois integrantes:
 https://www.figma.com/proto/piKVC7G2sThftSpZVlbpnc/VarRedura-team-library?node-id=512%3A407&scaling=scale-down&page-id=0%3A1&starting-point-node-id=525%3A160
