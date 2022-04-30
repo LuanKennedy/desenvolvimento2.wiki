@@ -6,7 +6,8 @@
 ![diagrama de classes-Page-2 drawio (2)](https://user-images.githubusercontent.com/89556525/166089484-ccb57ba3-ea2e-4ec6-930a-215720139407.png)
 
 
-![Diagrama de caso de uso](https://user-images.githubusercontent.com/89556525/161370113-e088e818-97b2-4a6d-b4bd-40879d44387d.jpg)
+
+![Diagrama de caso de uso corrigido](https://user-images.githubusercontent.com/89556525/166089494-d483cdb7-4024-4a0d-ae09-44fce237687f.jpg)
 
 
 O prototipo no figma foi feito pelos dois integrantes:
