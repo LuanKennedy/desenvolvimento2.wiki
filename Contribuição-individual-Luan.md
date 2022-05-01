@@ -13,5 +13,5 @@ Fluxo principal
 
 Fluxo alternativo
 
-![pagamento error](https://user-images.githubusercontent.com/89556525/166126857-f770ce5b-a6c7-4ea7-aefe-15ab156da097.png)
+![pagamento error](https://user-images.githubusercontent.com/89556525/166126892-9e12e700-c367-4ef3-b4ed-835e5a113cbd.png)
 
