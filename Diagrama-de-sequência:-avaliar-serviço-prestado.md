@@ -1,4 +1,4 @@
 Diagrama de sequência detalhando caso de uso "Avaliar serviço prestado".
 
-![diagrama de sequencia-Page-1 drawio](https://user-images.githubusercontent.com/89556525/172073423-bf86eef5-b9ac-44f6-9c6c-3f10ae6a141d.png)
+![diagrama de sequencia-Page-1 drawio](https://user-images.githubusercontent.com/89556525/172084508-6dae4e86-dc15-4f39-a993-ce4c251cc514.png)
 
